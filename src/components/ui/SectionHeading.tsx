@@ -9,7 +9,7 @@ export function SectionHeading({ eyebrow, title, highlight, description }: Secti
   return (
     <div>
       <p className="flex items-center gap-2 font-mono text-xs tracking-[0.2em] text-neon">
-        <span className="h-2 w-2 rounded-full bg-neon shadow-[0_0_10px_#B6F36B]" />
+        <span className="h-2 w-2 rounded-full bg-neon shadow-[0_0_10px_#FBBF24]" />
         {eyebrow}
       </p>
       <h2 className="mt-5 font-heading text-4xl font-bold tracking-tight sm:text-5xl">

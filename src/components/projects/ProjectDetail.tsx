@@ -30,7 +30,7 @@ export function ProjectDetail({ project, next }: ProjectDetailProps) {
         <Reveal>
           <header className="mt-8">
             <p className="inline-flex items-center gap-2 rounded-full border border-line bg-card/60 px-3 py-1 font-mono text-xs text-neon">
-              <span className="h-2 w-2 rounded-full bg-neon shadow-[0_0_10px_#B6F36B]" />
+              <span className="h-2 w-2 rounded-full bg-neon shadow-[0_0_10px_#FBBF24]" />
               {project.status}
             </p>
             <h1 className="mt-5 font-heading text-4xl font-bold tracking-tight sm:text-5xl">
@@ -63,8 +63,8 @@ export function ProjectDetail({ project, next }: ProjectDetailProps) {
             className="relative mt-10 aspect-16/10 overflow-hidden rounded-2xl p-0.5"
             style={{
               background:
-                "linear-gradient(135deg, #B6F36B 0%, rgba(182,243,107,0.1) 50%, #00D9FF 100%)",
-              boxShadow: "0 0 60px rgba(182,243,107,0.15), 0 0 90px rgba(0,217,255,0.1)",
+                "linear-gradient(135deg, #FBBF24 0%, rgba(251,191,36,0.1) 50%, #FF6B35 100%)",
+              boxShadow: "0 0 60px rgba(251,191,36,0.15), 0 0 90px rgba(255,107,53,0.1)",
             }}
           >
             <div className="relative h-full w-full overflow-hidden rounded-[calc(1rem-2px)] bg-card">

@@ -50,7 +50,7 @@ export function Footer() {
           <a
             href="#top"
             aria-label="Back to top"
-            className="grid h-10 w-10 place-items-center rounded-full bg-neon text-ink transition-all hover:shadow-[0_0_24px_rgba(182,243,107,0.5)]"
+            className="grid h-10 w-10 place-items-center rounded-full bg-neon text-ink transition-all hover:shadow-[0_0_24px_rgba(251,191,36,0.5)]"
           >
             <ArrowUp size={18} aria-hidden="true" />
           </a>

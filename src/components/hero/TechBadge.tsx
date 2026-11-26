@@ -29,11 +29,11 @@ export function ReactIcon() {
       viewBox="-12 -12 24 24"
       className="h-5 w-5"
       fill="none"
-      stroke="#00D9FF"
+      stroke="#FF6B35"
       strokeWidth="1"
       aria-hidden="true"
     >
-      <circle r="1.8" fill="#00D9FF" stroke="none" />
+      <circle r="1.8" fill="#FF6B35" stroke="none" />
       <ellipse rx="10" ry="4" />
       <ellipse rx="10" ry="4" transform="rotate(60)" />
       <ellipse rx="10" ry="4" transform="rotate(120)" />
@@ -55,7 +55,7 @@ export function NextIcon() {
 export function NodeIcon() {
   return (
     <svg viewBox="0 0 24 24" className="h-5 w-5" aria-hidden="true">
-      <polygon points="12,2 21,7 21,17 12,22 3,17 3,7" fill="#B6F36B" />
+      <polygon points="12,2 21,7 21,17 12,22 3,17 3,7" fill="#FBBF24" />
     </svg>
   );
 }

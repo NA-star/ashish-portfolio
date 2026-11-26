@@ -38,7 +38,7 @@ export function Experience() {
               />
               <span
                 aria-hidden="true"
-                className="absolute left-0 top-1.5 h-4 w-4 rounded-full bg-neon shadow-[0_0_16px_#B6F36B]"
+                className="absolute left-0 top-1.5 h-4 w-4 rounded-full bg-neon shadow-[0_0_16px_#FBBF24]"
               />
 
               <h3 className="font-heading text-2xl font-semibold sm:text-3xl">
@@ -79,9 +79,9 @@ export function Experience() {
             className="relative mx-auto aspect-4/3 w-full max-w-lg -rotate-3 overflow-hidden rounded-2xl p-0.5"
             style={{
               background:
-                "linear-gradient(135deg, #B6F36B 0%, rgba(182,243,107,0.1) 50%, #00D9FF 100%)",
+                "linear-gradient(135deg, #FBBF24 0%, rgba(251,191,36,0.1) 50%, #FF6B35 100%)",
               boxShadow:
-                "0 0 60px rgba(182,243,107,0.2), 0 0 90px rgba(0,217,255,0.12)",
+                "0 0 60px rgba(251,191,36,0.2), 0 0 90px rgba(255,107,53,0.12)",
             }}
           >
             <div className="relative h-full w-full overflow-hidden rounded-[calc(1rem-2px)] bg-card">

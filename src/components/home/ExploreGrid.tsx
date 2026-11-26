@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowUpRight, Briefcase, FolderKanban, Mail, User, Cpu, type LucideIcon } from "lucide-react";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { TiltCard } from "@/components/ui/TiltCard";
 
 const items: { href: string; title: string; text: string; icon: LucideIcon }[] = [
   { href: "/about", title: "About", text: "Who I am and how I work.", icon: User },
@@ -23,9 +24,10 @@ export function ExploreGrid() {
           {items.map((item, i) => (
             <li key={item.href}>
               <Reveal delay={i * 0.08} className="h-full">
+                <TiltCard className="h-full">
                 <Link
                   href={item.href}
-                  className="group flex h-full items-center gap-5 rounded-2xl border border-line bg-card/50 p-6 backdrop-blur-md transition-all duration-300 hover:-translate-y-1 hover:border-neon/50 hover:shadow-[0_0_30px_rgba(182,243,107,0.15)]"
+                  className="group flex h-full items-center gap-5 rounded-2xl border border-line bg-card/50 p-6 backdrop-blur-md transition-all duration-300 hover:-translate-y-1 hover:border-neon/50 hover:shadow-[0_0_30px_rgba(251,191,36,0.15)]"
                 >
                   <span className="grid h-14 w-14 shrink-0 place-items-center rounded-xl border border-neon/30 bg-neon/10 text-neon">
                     <item.icon size={26} aria-hidden="true" />
@@ -40,6 +42,7 @@ export function ExploreGrid() {
                     aria-hidden="true"
                   />
                 </Link>
+                </TiltCard>
               </Reveal>
             </li>
           ))}

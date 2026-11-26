@@ -1,14 +1,14 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-ink: #050a10;
-  --color-ink2: #0d121a;
-  --color-card: #121a24;
-  --color-neon: #b6f36b;
-  --color-aqua: #00d9ff;
-  --color-fg: #f5f7fa;
-  --color-muted: #8993a3;
-  --color-line: #25303d;
+  --color-ink: #0C0805;
+  --color-ink2: #15100B;
+  --color-card: #1D1610;
+  --color-neon: #FBBF24;
+  --color-aqua: #FF6B35;
+  --color-fg: #FFF8F0;
+  --color-muted: #A89A8A;
+  --color-line: #3A2D22;
 
   --font-heading: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
@@ -21,8 +21,8 @@ html {
 }
 
 body {
-  background: #050a10;
-  color: #f5f7fa;
+  background: #0C0805;
+  color: #FFF8F0;
   overflow-x: hidden;
 }
 
@@ -68,5 +68,32 @@ body {
   .particle,
   .scroll-dot {
     animation: none !important;
+  }
+}
+
+@keyframes gradient-shift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.ai-gradient-text {
+  background-image: linear-gradient(90deg, #FBBF24, #FF6B35, #FBBF24);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gradient-shift 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ai-gradient-text {
+    animation: none;
   }
 }

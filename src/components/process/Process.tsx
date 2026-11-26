@@ -2,6 +2,7 @@ import { Code, Lightbulb, PenTool, Rocket, type LucideIcon } from "lucide-react"
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { processSection, processSteps } from "@/data/portfolio";
+import { TiltCard } from "@/components/ui/TiltCard";
 
 const stepIcons: LucideIcon[] = [Lightbulb, PenTool, Code, Rocket];
 
@@ -30,6 +31,7 @@ export function Process() {
             return (
               <li key={step.title}>
                 <Reveal delay={i * 0.1} className="h-full">
+                  <TiltCard className="h-full">
                   <div className="h-full rounded-2xl border border-line bg-card/50 p-6 backdrop-blur-md transition-all duration-300 hover:-translate-y-1 hover:border-neon/50">
                     <Icon size={34} className="text-neon" aria-hidden="true" />
                     <h3 className="mt-6 font-heading text-xl font-semibold">
@@ -37,6 +39,7 @@ export function Process() {
                     </h3>
                     <p className="mt-3 text-sm leading-relaxed text-muted">{step.text}</p>
                   </div>
+                  </TiltCard>
                 </Reveal>
               </li>
             );

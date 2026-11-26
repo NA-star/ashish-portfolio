@@ -32,7 +32,7 @@ export function Hero() {
             variants={item}
             className="flex items-center gap-2 font-mono text-xs tracking-[0.2em] text-neon"
           >
-            <span className="h-2 w-2 rounded-full bg-neon shadow-[0_0_10px_#B6F36B]" />
+            <span className="h-2 w-2 rounded-full bg-neon shadow-[0_0_10px_#FBBF24]" />
             {profile.availability}
           </motion.p>
 
@@ -41,7 +41,7 @@ export function Hero() {
             className="mt-6 font-heading text-5xl font-bold leading-[1.05] tracking-tight sm:text-6xl xl:text-7xl"
           >
             Hi, I&apos;m {profile.name}.
-            <span className="mt-2 block text-neon">{profile.role}</span>
+            <span className="ai-gradient-text mt-2 block">{profile.role}</span>
           </motion.h1>
 
           <motion.p

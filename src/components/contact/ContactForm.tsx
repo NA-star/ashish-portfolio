@@ -74,7 +74,7 @@ export function ContactForm() {
 
       <button
         type="submit"
-        className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-neon px-6 py-3 font-semibold text-ink transition-all duration-300 hover:shadow-[0_0_28px_rgba(182,243,107,0.45)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon"
+        className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-neon px-6 py-3 font-semibold text-ink transition-all duration-300 hover:shadow-[0_0_28px_rgba(251,191,36,0.45)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon"
       >
         Send Message <Send size={18} aria-hidden="true" />
       </button>

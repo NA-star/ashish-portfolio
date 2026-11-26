@@ -22,9 +22,9 @@ export function HeroVisual() {
           className="absolute inset-0 -rotate-6 rounded-[2rem] p-0.5"
           style={{
             background:
-              "linear-gradient(135deg, #B6F36B 0%, rgba(182,243,107,0.1) 45%, #00D9FF 100%)",
+              "linear-gradient(135deg, #FBBF24 0%, rgba(251,191,36,0.1) 45%, #FF6B35 100%)",
             boxShadow:
-              "0 0 60px rgba(182,243,107,0.25), 0 0 90px rgba(0,217,255,0.15)",
+              "0 0 60px rgba(251,191,36,0.25), 0 0 90px rgba(255,107,53,0.15)",
           }}
         >
           <div className="h-full w-full rounded-[calc(2rem-2px)] bg-ink/80" />
@@ -56,7 +56,7 @@ export function HeroVisual() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.8, duration: 0.7, ease: "easeOut" }}
-          className="absolute -bottom-8 right-0 z-30 w-[90%] -rotate-3 rounded-2xl border border-neon/40 bg-ink2/90 p-4 font-mono text-[11px] leading-relaxed shadow-[0_0_40px_rgba(182,243,107,0.2)] backdrop-blur-md sm:-right-6 sm:w-[80%] sm:text-xs"
+          className="absolute -bottom-8 right-0 z-30 w-[90%] -rotate-3 rounded-2xl border border-neon/40 bg-ink2/90 p-4 font-mono text-[11px] leading-relaxed shadow-[0_0_40px_rgba(251,191,36,0.2)] backdrop-blur-md sm:-right-6 sm:w-[80%] sm:text-xs"
         >
           <div className="flex items-start gap-3">
             <ChevronRight size={14} className="mt-0.5 shrink-0 text-neon" aria-hidden="true" />

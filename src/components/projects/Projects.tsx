@@ -6,6 +6,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { TechIcon } from "@/components/ui/TechIcon";
 import { projects, projectsSection } from "@/data/portfolio";
+import { TiltCard } from "@/components/ui/TiltCard";
 
 const projectIcons: LucideIcon[] = [Headset, Server, Volume2];
 
@@ -35,7 +36,8 @@ export function Projects() {
             return (
               <li key={project.slug}>
                 <Reveal delay={i * 0.1} className="h-full">
-                  <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-card/50 backdrop-blur-md transition-all duration-300 hover:-translate-y-1 hover:border-neon/50 hover:shadow-[0_0_30px_rgba(182,243,107,0.15)]">
+                  <TiltCard className="h-full">
+                  <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-card/50 backdrop-blur-md transition-all duration-300 hover:-translate-y-1 hover:border-neon/50 hover:shadow-[0_0_30px_rgba(251,191,36,0.15)]">
                     <Link
                       href={href}
                       aria-label={`View details of ${project.title}`}
@@ -110,6 +112,7 @@ export function Projects() {
                       </div>
                     </div>
                   </article>
+                  </TiltCard>
                 </Reveal>
               </li>
             );

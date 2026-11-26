@@ -2,6 +2,7 @@ import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { TechIcon } from "@/components/ui/TechIcon";
 import { otherSkills, skills, skillsSection } from "@/data/portfolio";
+import { TiltCard } from "@/components/ui/TiltCard";
 
 export function Skills() {
   return (
@@ -25,12 +26,14 @@ export function Skills() {
           {skills.map((skill, i) => (
             <li key={skill.name}>
               <Reveal delay={(i % 4) * 0.08} className="h-full">
-                <div className="group flex h-full flex-col items-center gap-4 rounded-2xl border border-line bg-card/50 px-4 py-7 backdrop-blur-md transition-all duration-300 hover:-translate-y-1 hover:border-neon/50 hover:shadow-[0_0_30px_rgba(182,243,107,0.15)]">
+                <TiltCard className="h-full">
+                <div className="group flex h-full flex-col items-center gap-4 rounded-2xl border border-line bg-card/50 px-4 py-7 backdrop-blur-md transition-all duration-300 hover:-translate-y-1 hover:border-neon/50 hover:shadow-[0_0_30px_rgba(251,191,36,0.15)]">
                   <span className="grid h-16 w-16 place-items-center rounded-2xl border border-line bg-ink2/80 transition-colors group-hover:border-neon/40">
                     <TechIcon name={skill.name} size={34} />
                   </span>
                   <span className="text-sm font-medium text-fg/90">{skill.name}</span>
                 </div>
+                </TiltCard>
               </Reveal>
             </li>
           ))}
