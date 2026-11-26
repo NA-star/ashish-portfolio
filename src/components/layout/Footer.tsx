@@ -1,7 +1,8 @@
+import Link from "next/link";
 import { ArrowUp, Mail } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "@/components/ui/SocialIcons";
-import { contact, footerText, navLinks, profile } from "@/data/portfolio";
 import { CurrentYear } from "./CurrentYear";
+import { contact, footerText, navLinks, profile } from "@/data/portfolio";
 
 const iconButton =
   "grid h-11 w-11 place-items-center rounded-full border border-line text-fg/80 transition-colors hover:border-neon/60 hover:text-neon focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neon";
@@ -34,9 +35,9 @@ export function Footer() {
           <ul className="flex flex-wrap justify-center gap-x-8 gap-y-3 text-sm text-fg/80">
             {navLinks.map((link) => (
               <li key={link.href}>
-                <a href={link.href} className="transition-colors hover:text-neon">
+                <Link href={link.href} className="transition-colors hover:text-neon">
                   {link.label}
-                </a>
+                </Link>
               </li>
             ))}
           </ul>
@@ -47,7 +48,7 @@ export function Footer() {
             © <CurrentYear /> {profile.name}. All rights reserved.
           </p>
           <a
-            href="#home"
+            href="#top"
             aria-label="Back to top"
             className="grid h-10 w-10 place-items-center rounded-full bg-neon text-ink transition-all hover:shadow-[0_0_24px_rgba(182,243,107,0.5)]"
           >

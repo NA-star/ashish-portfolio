@@ -56,7 +56,7 @@ export function Hero() {
           </motion.p>
 
           <motion.div variants={item} className="mt-8 flex flex-wrap gap-4">
-            <ButtonLink href="#projects">
+            <ButtonLink href="/projects">
               Explore My Work <ArrowUpRight size={18} aria-hidden="true" />
             </ButtonLink>
             <ButtonLink href={resumeUrl} download variant="outline">
@@ -89,7 +89,7 @@ export function Hero() {
 
       {/* scroll indicator */}
       <a
-        href="#about"
+        href="#explore"
         aria-label="Scroll down"
         className="absolute bottom-6 left-1/2 hidden -translate-x-1/2 sm:block"
       >

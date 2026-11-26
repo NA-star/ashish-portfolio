@@ -9,7 +9,7 @@ export function About() {
   return (
     <section
       id="about"
-      className="relative isolate overflow-hidden py-24 lg:py-32"
+      className="relative isolate overflow-hidden pt-10 pb-24 lg:pt-14 lg:pb-32"
     >
       {/* soft background glows */}
       <div

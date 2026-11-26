@@ -22,11 +22,12 @@ export const contact = {
 export const resumeUrl = "/Ashish_Pal_Resume.pdf";
 
 export const navLinks = [
-  { label: "Home", href: "#home" },
-  { label: "About", href: "#about" },
-  { label: "Skills", href: "#skills" },
-  { label: "Projects", href: "#projects" },
-  { label: "Contact", href: "#contact" },
+  { label: "Home", href: "/" },
+  { label: "About", href: "/about" },
+  { label: "Skills", href: "/skills" },
+  { label: "Experience", href: "/experience" },
+  { label: "Projects", href: "/projects" },
+  { label: "Contact", href: "/contact" },
 ] as const;
 
 export const codeSnippet = {
@@ -108,11 +109,18 @@ export const experience = {
 };
 
 export interface Project {
+  slug: string;
   title: string;
-  description: string;
+  summary: string; // card ke liye chhota text
+  tagline: string; // detail page ke upar
+  overview: string[]; // detail page ke paragraphs
+  features: string[]; // "What it does" list
   tech: string[];
-  status?: string;
-  image?: string; // screenshot ka path, jaise "/projects/bajaj-portal.png"
+  type: string;
+  role: string;
+  status: string;
+  image?: string;
+  gallery?: string[]; // extra screenshots, jaise ["/projects/bajaj-2.png"]
   liveUrl?: string;
   githubUrl?: string;
 }
@@ -127,31 +135,81 @@ export const projectsSection = {
 
 export const projects: Project[] = [
   {
+    slug: "bajaj-support-portal",
     title: "Bajaj Support Portal",
-    description:
-      "Customer support portal to streamline service requests and ticket management, with authentication, ticket tracking, real-time notifications and an admin dashboard. Deployed on AWS and actively used in production by Bajaj.",
-    tech: ["Next.js", "React", "Node.js", "Express.js", "Supabase", "AWS", "Axios"],
+    summary:
+      "Customer support portal to streamline service requests and ticket management, actively used in production by Bajaj.",
+    tagline: "A customer support portal for service requests and ticket management.",
+    overview: [
+      "The Bajaj Support Portal was built to streamline how service requests and tickets are handled. It combines authentication, ticket tracking and real-time notifications with an admin dashboard for managing everything in one place.",
+      "The backend uses Supabase for database management and authentication, with APIs integrated through Axios. The portal is deployed on AWS for scalable and reliable production use and is actively used in production by Bajaj.",
+    ],
+    features: [
+      "Service request and ticket management",
+      "Secure authentication",
+      "Ticket tracking",
+      "Real-time notifications",
+      "Admin dashboard",
+      "Supabase for database and authentication, Axios for API integration",
+      "Deployed on AWS for scalable, reliable production use",
+    ],
+    tech: ["Next.js", "React", "Node.js", "Express.js", "REST APIs", "Axios", "Supabase", "AWS"],
+    type: "Web application",
+    role: "Software Development Engineer – I, RIAB Technologies",
     status: "In production",
     image: "/projects/bajaj-portal.png",
     liveUrl: "https://support.koanpay.com/",
   },
   {
+    slug: "koanpay-tms",
     title: "Koanpay – Terminal Management System",
-    description:
-      "Terminal Management System to manage payment devices and transactions, with multi-role authentication, OTA updates and transaction analytics. Used internally by RIAB Technologies.",
-    tech: ["Next.js", "React", "React Native", "Node.js", "TypeScript", "Expo", "Supabase", "AWS"],
+    summary:
+      "Terminal Management System to manage payment devices and transactions, used internally by RIAB Technologies.",
+    tagline: "A Terminal Management System (TMS) for payment devices and transactions.",
+    overview: [
+      "Koanpay TMS is a Terminal Management System built to manage payment devices and their transactions. It supports multiple user roles, over-the-air (OTA) updates and transaction analytics.",
+      "Supabase powers the backend services and database operations, with Axios handling API communication. It is deployed on AWS for high availability and scalability, and is used internally by RIAB Technologies to manage devices and operations.",
+    ],
+    features: [
+      "Management of payment devices and transactions",
+      "Multi-role authentication",
+      "OTA (over-the-air) updates",
+      "Transaction analytics",
+      "Supabase backend services and database operations",
+      "Deployed on AWS for high availability and scalability",
+    ],
+    tech: ["Next.js", "React", "React Native", "Node.js", "TypeScript", "Expo", "REST APIs", "Supabase", "Axios", "AWS"],
+    type: "Management platform",
+    role: "Software Development Engineer – I, RIAB Technologies",
     status: "In production",
     image: "/projects/koanpay-tms.png",
     liveUrl: "https://service.riab.co.in/",
   },
   {
+    slug: "ils-merchant-app",
     title: "ILS Merchant App",
-    description:
-      "Android merchant app for real-time payment transaction monitoring and soundbox-style announcements, using MQTT messaging and API-based transaction updates.",
-    tech: ["React Native", "Expo", "TypeScript", "MQTT", "Axios"],
+    summary:
+      "Android merchant app for real-time payment transaction monitoring and soundbox-style announcements.",
+    tagline: "An Android merchant app with real-time transaction alerts and audio announcements.",
+    overview: [
+      "The ILS Merchant App is an Android application focused on real-time payment transaction monitoring and soundbox-style transaction announcements for merchants.",
+      "It receives transaction events through both MQTT-based real-time messaging and API-based updates, then triggers timely in-app notifications and audio announcements. Background MQTT connectivity and merchant/device identification (MID/TID) keep events flowing continuously.",
+    ],
+    features: [
+      "Real-time payment transaction monitoring",
+      "Soundbox-style audio announcements for transactions",
+      "MQTT messaging plus API-based transaction updates",
+      "Multiple announcement sounds with different audio patterns",
+      "Background MQTT connectivity for continuous event delivery",
+      "Merchant and device identification using MID/TID",
+      "Configurable notification and sound behaviour",
+    ],
+    tech: ["React Native", "Expo", "TypeScript", "REST APIs", "Axios", "MQTT"],
+    type: "Android mobile app",
+    role: "Software Development Engineer – I, RIAB Technologies",
     status: "In development",
     image: "/projects/ils-merchant.png",
-    githubUrl: "https://github.com/NA-star/ils-merchant-app.git",
+    githubUrl: "https://github.com/NA-star/ils-merchant-app",
   },
 ];
 

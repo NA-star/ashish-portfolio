@@ -8,7 +8,7 @@ export function Experience() {
   return (
     <section
       id="experience"
-      className="relative isolate overflow-hidden py-24 lg:py-32"
+      className="relative isolate overflow-hidden pt-10 pb-24 lg:pt-14 lg:pb-32"
     >
       <div
         aria-hidden="true"
@@ -34,7 +34,7 @@ export function Experience() {
               {/* vertical line + dot */}
               <span
                 aria-hidden="true"
-                className="absolute bottom-0 left-[7px] top-2 w-px bg-linear-to-b from-neon via-neon/40 to-transparent"
+                className="absolute bottom-0 left-1.75 top-2 w-px bg-linear-to-b from-neon via-neon/40 to-transparent"
               />
               <span
                 aria-hidden="true"

@@ -23,12 +23,12 @@ export function Contact() {
   ];
 
   return (
-    <section id="contact" className="relative isolate overflow-hidden py-24 lg:py-32">
+    <section id="contact" className="relative isolate overflow-hidden pt-10 pb-24 lg:pt-14 lg:pb-32">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 -z-10"
       >
-        <div className="absolute -bottom-32 -right-24 h-[28rem] w-[28rem] rounded-full bg-aqua/15 blur-[140px]" />
+        <div className="absolute -bottom-32 -right-24 h-112 w-md rounded-full bg-aqua/15 blur-[140px]" />
         <div className="absolute -left-24 top-1/4 h-96 w-96 rounded-full bg-neon/10 blur-[120px]" />
       </div>
 

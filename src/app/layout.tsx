@@ -2,6 +2,9 @@ import type { Metadata, Viewport } from "next";
 import { Space_Grotesk, Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { MotionProvider } from "@/components/MotionProvider";
+import { Suspense } from "react";
+import { Navbar } from "@/components/layout/Navbar";
+import { Footer } from "@/components/layout/Footer";
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
@@ -22,7 +25,10 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Ashish Pal – Full Stack Developer",
+  title: {
+    default: "Ashish Pal – Full Stack Developer",
+    template: "%s | Ashish Pal",
+  },
   description:
     "Portfolio of Ashish Pal, a Full Stack Developer from Mumbai, India building modern web experiences and scalable applications.",
 };
@@ -40,7 +46,13 @@ export default function RootLayout({
       className={`${spaceGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable}`}
     >
       <body className="bg-ink font-sans text-fg antialiased">
-        <MotionProvider>{children}</MotionProvider>
+        <MotionProvider>
+          <Suspense fallback={<div className="h-16" />}>
+            <Navbar />
+          </Suspense>
+          <main>{children}</main>
+          <Footer />
+        </MotionProvider>
       </body>
     </html>
   );
